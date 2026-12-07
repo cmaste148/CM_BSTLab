@@ -1,0 +1,5 @@
+ninja_dyndep_version = 1.0
+build CMakeFiles/BinarySearchTreeLab.dir/main.cpp.obj: dyndep
+
+build CMakeFiles/BinarySearchTreeLab.dir/Tree.cpp.obj: dyndep
+

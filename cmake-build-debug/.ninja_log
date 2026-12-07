@@ -1,0 +1,14 @@
+# ninja log v7
+14	479	8183268328731890	CMakeFiles/BinarySearchTreeLab.dir/Tree.cpp.obj.ddi	deb060a8d665244e
+17	296	8183268756531037	CMakeFiles/BinarySearchTreeLab.dir/main.cpp.obj.ddi	a6e434e4591fe4a8
+28	101	8183282067374268	CMakeFiles/BinarySearchTreeLab.dir/CXX.dd	c5625e269906c0f4
+28	101	8183282067374268	CMakeFiles/BinarySearchTreeLab.dir/CXXModules.json	c5625e269906c0f4
+28	101	8183282067374268	CMakeFiles/BinarySearchTreeLab.dir/main.cpp.obj.modmap	c5625e269906c0f4
+28	101	8183282067374268	CMakeFiles/BinarySearchTreeLab.dir/Tree.cpp.obj.modmap	c5625e269906c0f4
+368	1087	8183268760041647	CMakeFiles/BinarySearchTreeLab.dir/main.cpp.obj	edf0e79ed3f48d8d
+594	1449	8183268334527858	CMakeFiles/BinarySearchTreeLab.dir/Tree.cpp.obj	bf513cca2a2c42e1
+1087	1253	8183268767232406	BinarySearchTreeLab.exe	ef2fd897f67e9b0b
+16	52	8183286949522966	CMakeFiles/BinarySearchTreeLab.dir/CXX.dd	c5625e269906c0f4
+16	52	8183286949522966	CMakeFiles/BinarySearchTreeLab.dir/CXXModules.json	c5625e269906c0f4
+16	52	8183286949522966	CMakeFiles/BinarySearchTreeLab.dir/main.cpp.obj.modmap	c5625e269906c0f4
+16	52	8183286949522966	CMakeFiles/BinarySearchTreeLab.dir/Tree.cpp.obj.modmap	c5625e269906c0f4

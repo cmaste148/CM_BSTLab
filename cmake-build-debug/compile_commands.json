@@ -1,0 +1,14 @@
+[
+{
+  "directory": "C:/Users/cmast/CLionProjects/260/BinarySearchTreeLab/cmake-build-debug",
+  "command": "\"E:\\CLion 2026.3.0.3\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\BinarySearchTreeLab.dir\\main.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\BinarySearchTreeLab.dir\\main.cpp.obj -c C:\\Users\\cmast\\CLionProjects\\260\\BinarySearchTreeLab\\main.cpp",
+  "file": "C:/Users/cmast/CLionProjects/260/BinarySearchTreeLab/main.cpp",
+  "output": "C:/Users/cmast/CLionProjects/260/BinarySearchTreeLab/cmake-build-debug/CMakeFiles/BinarySearchTreeLab.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/cmast/CLionProjects/260/BinarySearchTreeLab/cmake-build-debug",
+  "command": "\"E:\\CLion 2026.3.0.3\\bin\\mingw\\bin\\c++.exe\" -g -std=gnu++20 -fdiagnostics-color=always -fmodules-ts -fmodule-mapper=CMakeFiles\\BinarySearchTreeLab.dir\\Tree.cpp.obj.modmap -MD -fdeps-format=p1689r5 -x c++ -o CMakeFiles\\BinarySearchTreeLab.dir\\Tree.cpp.obj -c C:\\Users\\cmast\\CLionProjects\\260\\BinarySearchTreeLab\\Tree.cpp",
+  "file": "C:/Users/cmast/CLionProjects/260/BinarySearchTreeLab/Tree.cpp",
+  "output": "C:/Users/cmast/CLionProjects/260/BinarySearchTreeLab/cmake-build-debug/CMakeFiles/BinarySearchTreeLab.dir/Tree.cpp.obj"
+}
+]
