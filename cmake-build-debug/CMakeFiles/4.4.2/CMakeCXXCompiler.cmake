@@ -1,4 +1,4 @@
-set(CMAKE_CXX_COMPILER "E:/CLion 2026.3.0.3/bin/mingw/bin/c++.exe")
+set(CMAKE_CXX_COMPILER "C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/bin/c++.exe")
 set(CMAKE_CXX_COMPILER_ARG1 "")
 set(CMAKE_CXX_COMPILER_ID "GNU")
 set(CMAKE_CXX_COMPILER_VERSION "15.2.0")
@@ -26,14 +26,14 @@ set(CMAKE_CXX_COMPILER_ARCHITECTURE_ID "x86_64")
 
 
 
-set(CMAKE_AR "E:/CLion 2026.3.0.3/bin/mingw/bin/ar.exe")
-set(CMAKE_CXX_COMPILER_AR "E:/CLion 2026.3.0.3/bin/mingw/bin/gcc-ar.exe")
-set(CMAKE_RANLIB "E:/CLion 2026.3.0.3/bin/mingw/bin/ranlib.exe")
-set(CMAKE_CXX_COMPILER_RANLIB "E:/CLion 2026.3.0.3/bin/mingw/bin/gcc-ranlib.exe")
-set(CMAKE_LINKER "E:/CLion 2026.3.0.3/bin/mingw/bin/ld.exe")
+set(CMAKE_AR "C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/bin/ar.exe")
+set(CMAKE_CXX_COMPILER_AR "C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/bin/gcc-ar.exe")
+set(CMAKE_RANLIB "C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/bin/ranlib.exe")
+set(CMAKE_CXX_COMPILER_RANLIB "C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/bin/gcc-ranlib.exe")
+set(CMAKE_LINKER "C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/bin/ld.exe")
 set(CMAKE_LINKER_LINK "")
 set(CMAKE_LINKER_LLD "")
-set(CMAKE_CXX_COMPILER_LINKER "E:/CLion 2026.3.0.3/bin/mingw/x86_64-w64-mingw32/bin/ld.exe")
+set(CMAKE_CXX_COMPILER_LINKER "C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/x86_64-w64-mingw32/bin/ld.exe")
 set(CMAKE_CXX_COMPILER_LINKER_ARCHITECTURE_FLAGS "-m;i386pep")
 set(CMAKE_CXX_COMPILER_LINKER_ID "GNU")
 set(CMAKE_CXX_COMPILER_LINKER_VERSION "2.46")
@@ -92,12 +92,12 @@ endif()
 
 
 
-set(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES "E:/CLion 2026.3.0.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++;E:/CLion 2026.3.0.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32;E:/CLion 2026.3.0.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/backward;E:/CLion 2026.3.0.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include;E:/CLion 2026.3.0.3/bin/mingw/include;E:/CLion 2026.3.0.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed;E:/CLion 2026.3.0.3/bin/mingw/x86_64-w64-mingw32/include")
+set(CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES "C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++;C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/x86_64-w64-mingw32;C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include/c++/backward;C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include;C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/include;C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/lib/gcc/x86_64-w64-mingw32/15.2.0/include-fixed;C:/Program Files/JetBrains/CLion 2026.3.0.3/bin/mingw/x86_64-w64-mingw32/include")
 set(CMAKE_CXX_IMPLICIT_LINK_LIBRARIES "")
 set(CMAKE_CXX_IMPLICIT_LINK_DIRECTORIES "")
 set(CMAKE_CXX_IMPLICIT_LINK_FRAMEWORK_DIRECTORIES "")
 set(CMAKE_CXX_COMPILER_CLANG_RESOURCE_DIR "")
 
 set(CMAKE_CXX_COMPILER_IMPORT_STD "")
-set(CMAKE_CXX_COMPILER_IMPORT_STD_ERROR_MESSAGE  "Experimental `import std` support not enabled when detecting toolchain; it must be set before `CXX` is enabled (usually a `project()` call)")
+set(CMAKE_CXX_COMPILER_IMPORT_STD_ERROR_MESSAGE  "Unsupported generator: MinGW Makefiles")
 set(CMAKE_CXX_STDLIB_MODULES_JSON "")

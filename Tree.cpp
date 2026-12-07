@@ -14,20 +14,37 @@ Tree::Tree()
 
 Tree::~Tree()
 {
+
 	deleteTree(root);
 }
 
 void Tree::deleteTree(Node* root)
 {
-	if (this->root == nullptr)
+	// if (this->root == nullptr)
+	// {
+	// 	return;
+	// }
+
+	if (root->getLeft()  == nullptr)
 	{
-		return;
+		if (root->getRight() == nullptr)
+		{
+			delete root;
+			return;
+		}
+		deleteTree(root->getRight());
 	}
 
-	deleteTree(root->getLeft());
-	deleteTree(root->getRight());
-	delete root;
-	root = nullptr;
+	else
+	{
+		deleteTree(root->getLeft());
+	}
+
+
+
+
+	//root = nullptr;
+
 }
 
 void Tree::insertValue(int value)

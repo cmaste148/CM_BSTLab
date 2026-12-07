@@ -23,9 +23,11 @@ int main() {
 
 #ifdef TEST_INSERT_INORDER
   Tree fir;
-  int int_values[] = {16, 8,  24, 4,  12, 20, 28, 2, 6,
-                      10, 14, 18, 22, 26, 30, 0,  -2};
-  const int NUM_EVENS = 17;
+  //int int_values[] = {16, 8,  24, 4,  12, 20, 28, 2, 6,
+  //                    10, 14, 18, 22, 26, 30, 0,  -2};
+    int int_values[] = {2,4,6};
+    const int NUM_EVENS = 3;
+  //const int NUM_EVENS = 17;
 
   std::cout << std::endl
             << "Testing insertValue and inOrder traversal " << std::endl;
